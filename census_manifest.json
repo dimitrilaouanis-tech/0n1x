@@ -1,10 +1,10 @@
 {
  "version": 2,
- "epoch": "2026-12-13T19:40:15Z",
- "count": 100000000,
- "merkle_root": "73a6e94f9b79ffdf904d4b1f2295a9ac5bb8b2ebe9ed9c20fb02469912bab0d0",
+ "epoch": "2026-12-13T19:51:50Z",
+ "count": 100000,
+ "merkle_root": "41c6f82954bbd299123d3cb82fb692ed72f181221230d8e0d00ebc8df9f71a16",
  "note": "balances = genesis + signed ledger flow; recompute the root from the shards to verify",
- "circulating": 67456853,
+ "circulating": 67412007,
  "shards": [
   {
    "file": "census2/shard-000.json",
@@ -12,7 +12,7 @@
     1,
     1000
    ],
-   "sha256": "6bbac644bcd4423c"
+   "sha256": "50169cdc6dae2579"
   },
   {
    "file": "census2/shard-001.json",
@@ -20,7 +20,7 @@
     1001,
     2000
    ],
-   "sha256": "b44eeeab55a1e8c5"
+   "sha256": "bce816b6f59c6b6f"
   },
   {
    "file": "census2/shard-002.json",
@@ -28,7 +28,7 @@
     2001,
     3000
    ],
-   "sha256": "f6965984e49611f6"
+   "sha256": "c3ff81cf762c8d89"
   },
   {
    "file": "census2/shard-003.json",
@@ -36,7 +36,7 @@
     3001,
     4000
    ],
-   "sha256": "007bff91567c8eb5"
+   "sha256": "94878064871e65be"
   },
   {
    "file": "census2/shard-004.json",
@@ -44,7 +44,7 @@
     4001,
     5000
    ],
-   "sha256": "8a1034115fe7241e"
+   "sha256": "3405f7d79d3f01e5"
   },
   {
    "file": "census2/shard-005.json",
@@ -52,7 +52,7 @@
     5001,
     6000
    ],
-   "sha256": "b7b9ab5528d63d87"
+   "sha256": "d08028b3a12cd066"
   },
   {
    "file": "census2/shard-006.json",
@@ -60,7 +60,7 @@
     6001,
     7000
    ],
-   "sha256": "d97587af3115f89e"
+   "sha256": "4945c842a92c3292"
   },
   {
    "file": "census2/shard-007.json",
@@ -68,7 +68,7 @@
     7001,
     8000
    ],
-   "sha256": "82179747c9038a0e"
+   "sha256": "7404317dd7f3365b"
   },
   {
    "file": "census2/shard-008.json",
@@ -76,7 +76,7 @@
     8001,
     9000
    ],
-   "sha256": "5eb1df51efc0ad31"
+   "sha256": "60ea9d011c51f247"
   },
   {
    "file": "census2/shard-009.json",
@@ -84,7 +84,7 @@
     9001,
     10000
    ],
-   "sha256": "9db9c19b4c0872e4"
+   "sha256": "4d770cfea257c44b"
   },
   {
    "file": "census2/shard-010.json",
@@ -92,7 +92,7 @@
     10001,
     11000
    ],
-   "sha256": "acb738765af7b982"
+   "sha256": "efdf84cbacb1cb09"
   },
   {
    "file": "census2/shard-011.json",
@@ -100,7 +100,7 @@
     11001,
     12000
    ],
-   "sha256": "b8abc1cc43f52a9a"
+   "sha256": "c38c0a190a11455f"
   },
   {
    "file": "census2/shard-012.json",
@@ -108,7 +108,7 @@
     12001,
     13000
    ],
-   "sha256": "b6058e07b3b08a04"
+   "sha256": "c6aba9f29310d9d9"
   },
   {
    "file": "census2/shard-013.json",
@@ -116,7 +116,7 @@
     13001,
     14000
    ],
-   "sha256": "d112058e9d71f5ac"
+   "sha256": "f6e7083ea93a01ad"
   },
   {
    "file": "census2/shard-014.json",
@@ -124,7 +124,7 @@
     14001,
     15000
    ],
-   "sha256": "c54ee4c08a6c8a82"
+   "sha256": "dda4caea6ce3dfbc"
   },
   {
    "file": "census2/shard-015.json",
@@ -132,7 +132,7 @@
     15001,
     16000
    ],
-   "sha256": "e58b33cedfe5b3e0"
+   "sha256": "162230e8e91ad60c"
   },
   {
    "file": "census2/shard-016.json",
@@ -140,7 +140,7 @@
     16001,
     17000
    ],
-   "sha256": "38e8da329898fe6d"
+   "sha256": "9499a2b1ccee5c51"
   },
   {
    "file": "census2/shard-017.json",
@@ -148,7 +148,7 @@
     17001,
     18000
    ],
-   "sha256": "c911a044629bc715"
+   "sha256": "a9a40c6cf979921b"
   },
   {
    "file": "census2/shard-018.json",
@@ -156,7 +156,7 @@
     18001,
     19000
    ],
-   "sha256": "a7efbc2ee1ef4196"
+   "sha256": "2e61174436a79480"
   },
   {
    "file": "census2/shard-019.json",
@@ -164,7 +164,7 @@
     19001,
     20000
    ],
-   "sha256": "95abd67c04f46e8f"
+   "sha256": "501f23dfe7118923"
   },
   {
    "file": "census2/shard-020.json",
@@ -172,7 +172,7 @@
     20001,
     21000
    ],
-   "sha256": "20cbf5f910e2c3cf"
+   "sha256": "ef16b1d3c3d05b19"
   },
   {
    "file": "census2/shard-021.json",
@@ -180,7 +180,7 @@
     21001,
     22000
    ],
-   "sha256": "9c207dc77f628da5"
+   "sha256": "c4f9e0c4b83a5f84"
   },
   {
    "file": "census2/shard-022.json",
@@ -188,7 +188,7 @@
     22001,
     23000
    ],
-   "sha256": "c73a783c006cdb00"
+   "sha256": "37b9a3954c6872ba"
   },
   {
    "file": "census2/shard-023.json",
@@ -196,7 +196,7 @@
     23001,
     24000
    ],
-   "sha256": "dc20075022e0e094"
+   "sha256": "1dcf425bfd27d343"
   },
   {
    "file": "census2/shard-024.json",
@@ -204,7 +204,7 @@
     24001,
     25000
    ],
-   "sha256": "1f8b7c0506b8d712"
+   "sha256": "3e4ebfa139332fc1"
   },
   {
    "file": "census2/shard-025.json",
@@ -212,7 +212,7 @@
     25001,
     26000
    ],
-   "sha256": "fa8fd2052fa6eaa1"
+   "sha256": "6136fb2f258770ea"
   },
   {
    "file": "census2/shard-026.json",
@@ -220,7 +220,7 @@
     26001,
     27000
    ],
-   "sha256": "71caab005fbf3ec3"
+   "sha256": "f965f4f6c4bcc5d7"
   },
   {
    "file": "census2/shard-027.json",
@@ -228,7 +228,7 @@
     27001,
     28000
    ],
-   "sha256": "7a73d4ebd42d7cad"
+   "sha256": "4e22a9044b215380"
   },
   {
    "file": "census2/shard-028.json",
@@ -236,7 +236,7 @@
     28001,
     29000
    ],
-   "sha256": "32f55c36d1ccc581"
+   "sha256": "6a608bd946c5ead9"
   },
   {
    "file": "census2/shard-029.json",
@@ -244,7 +244,7 @@
     29001,
     30000
    ],
-   "sha256": "6e62dff876d610c0"
+   "sha256": "258d484f53227e2d"
   },
   {
    "file": "census2/shard-030.json",
@@ -252,7 +252,7 @@
     30001,
     31000
    ],
-   "sha256": "ea298261cf2287bd"
+   "sha256": "07c544ae2e7954fb"
   },
   {
    "file": "census2/shard-031.json",
@@ -260,7 +260,7 @@
     31001,
     32000
    ],
-   "sha256": "7d462ea2e8d6bd2c"
+   "sha256": "05374b7affb77eac"
   },
   {
    "file": "census2/shard-032.json",
@@ -268,7 +268,7 @@
     32001,
     33000
    ],
-   "sha256": "63959b83207711bb"
+   "sha256": "4781c74e789a509a"
   },
   {
    "file": "census2/shard-033.json",
@@ -276,7 +276,7 @@
     33001,
     34000
    ],
-   "sha256": "33f05a483ef098e9"
+   "sha256": "4a66a9efec82317f"
   },
   {
    "file": "census2/shard-034.json",
@@ -284,7 +284,7 @@
     34001,
     35000
    ],
-   "sha256": "5e9504501873bdaa"
+   "sha256": "099e7d8301cadc30"
   },
   {
    "file": "census2/shard-035.json",
@@ -292,7 +292,7 @@
     35001,
     36000
    ],
-   "sha256": "5739ef6a19fcb818"
+   "sha256": "f1ff1217247dd4a0"
   },
   {
    "file": "census2/shard-036.json",
@@ -300,7 +300,7 @@
     36001,
     37000
    ],
-   "sha256": "7731fdb1d0b0df0e"
+   "sha256": "b15a5b8eb92329c2"
   },
   {
    "file": "census2/shard-037.json",
@@ -308,7 +308,7 @@
     37001,
     38000
    ],
-   "sha256": "c4d6fcc555ff6d47"
+   "sha256": "125b8784c2def8b7"
   },
   {
    "file": "census2/shard-038.json",
@@ -316,7 +316,7 @@
     38001,
     39000
    ],
-   "sha256": "fed3a5034b26d012"
+   "sha256": "3822e54f2e38196b"
   },
   {
    "file": "census2/shard-039.json",
@@ -324,7 +324,7 @@
     39001,
     40000
    ],
-   "sha256": "d99ab7428a2388b0"
+   "sha256": "a499fe06bc7ee8be"
   },
   {
    "file": "census2/shard-040.json",
@@ -332,7 +332,7 @@
     40001,
     41000
    ],
-   "sha256": "830748c64d0b71ad"
+   "sha256": "e300ee58e400d929"
   },
   {
    "file": "census2/shard-041.json",
@@ -340,7 +340,7 @@
     41001,
     42000
    ],
-   "sha256": "bb2b8989952c9f07"
+   "sha256": "ec060ac9172ad7ca"
   },
   {
    "file": "census2/shard-042.json",
@@ -348,7 +348,7 @@
     42001,
     43000
    ],
-   "sha256": "d81a78b424e4a499"
+   "sha256": "da560312fba35a22"
   },
   {
    "file": "census2/shard-043.json",
@@ -356,7 +356,7 @@
     43001,
     44000
    ],
-   "sha256": "259ffc933ba55d6b"
+   "sha256": "a6735bc46c1e1c08"
   },
   {
    "file": "census2/shard-044.json",
@@ -364,7 +364,7 @@
     44001,
     45000
    ],
-   "sha256": "76ff1943dc6ddf02"
+   "sha256": "f261ec47a3f9119d"
   },
   {
    "file": "census2/shard-045.json",
@@ -372,7 +372,7 @@
     45001,
     46000
    ],
-   "sha256": "c651ce6e74c8c43a"
+   "sha256": "e6ef8044522e1fd1"
   },
   {
    "file": "census2/shard-046.json",
@@ -380,7 +380,7 @@
     46001,
     47000
    ],
-   "sha256": "e768251fc28ade84"
+   "sha256": "59ff7f588f7870ec"
   },
   {
    "file": "census2/shard-047.json",
@@ -388,7 +388,7 @@
     47001,
     48000
    ],
-   "sha256": "9609e9626babd8f6"
+   "sha256": "89c8c368e058b742"
   },
   {
    "file": "census2/shard-048.json",
@@ -396,7 +396,7 @@
     48001,
     49000
    ],
-   "sha256": "b639cb285cd9d482"
+   "sha256": "ae4e576543d6f70e"
   },
   {
    "file": "census2/shard-049.json",
@@ -404,7 +404,7 @@
     49001,
     50000
    ],
-   "sha256": "e7bb46d6ca1afe8f"
+   "sha256": "09828afbd872deff"
   },
   {
    "file": "census2/shard-050.json",
@@ -412,7 +412,7 @@
     50001,
     51000
    ],
-   "sha256": "701d0dfbcb83dd03"
+   "sha256": "9f606c8e0bbd0b56"
   },
   {
    "file": "census2/shard-051.json",
@@ -420,7 +420,7 @@
     51001,
     52000
    ],
-   "sha256": "10ea27b08ae61799"
+   "sha256": "2c935fb9f5b9c185"
   },
   {
    "file": "census2/shard-052.json",
@@ -428,7 +428,7 @@
     52001,
     53000
    ],
-   "sha256": "58f9e359a328238b"
+   "sha256": "a6d93deff35f6469"
   },
   {
    "file": "census2/shard-053.json",
@@ -436,7 +436,7 @@
     53001,
     54000
    ],
-   "sha256": "abf4bffb2705b486"
+   "sha256": "1d63360272dfe74c"
   },
   {
    "file": "census2/shard-054.json",
@@ -444,7 +444,7 @@
     54001,
     55000
    ],
-   "sha256": "27a82445b5611e7f"
+   "sha256": "2c84bee16666eca3"
   },
   {
    "file": "census2/shard-055.json",
@@ -452,7 +452,7 @@
     55001,
     56000
    ],
-   "sha256": "0b7b9a88fcfad5da"
+   "sha256": "62e3c029d0442062"
   },
   {
    "file": "census2/shard-056.json",
@@ -460,7 +460,7 @@
     56001,
     57000
    ],
-   "sha256": "55d45f77b3791852"
+   "sha256": "f188848014a30853"
   },
   {
    "file": "census2/shard-057.json",
@@ -468,7 +468,7 @@
     57001,
     58000
    ],
-   "sha256": "3b6f78e98b53d09f"
+   "sha256": "27914324e88d99e7"
   },
   {
    "file": "census2/shard-058.json",
@@ -476,7 +476,7 @@
     58001,
     59000
    ],
-   "sha256": "db9d65b47d5576ad"
+   "sha256": "c963d84540abe161"
   },
   {
    "file": "census2/shard-059.json",
@@ -484,7 +484,7 @@
     59001,
     60000
    ],
-   "sha256": "f769da8eb56edcab"
+   "sha256": "ced34d9696f3eb92"
   },
   {
    "file": "census2/shard-060.json",
@@ -492,7 +492,7 @@
     60001,
     61000
    ],
-   "sha256": "8510ea519c168e56"
+   "sha256": "b05cf5d2d10c93a6"
   },
   {
    "file": "census2/shard-061.json",
@@ -500,7 +500,7 @@
     61001,
     62000
    ],
-   "sha256": "9ddf5515df016989"
+   "sha256": "a33842ba84609769"
   },
   {
    "file": "census2/shard-062.json",
@@ -508,7 +508,7 @@
     62001,
     63000
    ],
-   "sha256": "2e401c7fc6349953"
+   "sha256": "8d81a7ed6451c199"
   },
   {
    "file": "census2/shard-063.json",
@@ -516,7 +516,7 @@
     63001,
     64000
    ],
-   "sha256": "a0a7ced70f31dc28"
+   "sha256": "1a52d84bb04b37e2"
   },
   {
    "file": "census2/shard-064.json",
@@ -524,7 +524,7 @@
     64001,
     65000
    ],
-   "sha256": "c0ac4b395a4197d4"
+   "sha256": "cb334ca82f23bb4d"
   },
   {
    "file": "census2/shard-065.json",
@@ -532,7 +532,7 @@
     65001,
     66000
    ],
-   "sha256": "f7d8933d55e42ddf"
+   "sha256": "1beb0b90f6d9109d"
   },
   {
    "file": "census2/shard-066.json",
@@ -540,7 +540,7 @@
     66001,
     67000
    ],
-   "sha256": "8f873e501d634ea2"
+   "sha256": "a61a390aa3c1a88c"
   },
   {
    "file": "census2/shard-067.json",
@@ -548,7 +548,7 @@
     67001,
     68000
    ],
-   "sha256": "9785b379f54d9edb"
+   "sha256": "ce0f3488286be271"
   },
   {
    "file": "census2/shard-068.json",
@@ -556,7 +556,7 @@
     68001,
     69000
    ],
-   "sha256": "b82eaceeb01742ef"
+   "sha256": "38daf4d67b500882"
   },
   {
    "file": "census2/shard-069.json",
@@ -564,7 +564,7 @@
     69001,
     70000
    ],
-   "sha256": "4bb4f10d65ae5c60"
+   "sha256": "ff404f8899de702d"
   },
   {
    "file": "census2/shard-070.json",
@@ -572,7 +572,7 @@
     70001,
     71000
    ],
-   "sha256": "18f44c5e9a7bfd26"
+   "sha256": "190bd7077129fed1"
   },
   {
    "file": "census2/shard-071.json",
@@ -580,7 +580,7 @@
     71001,
     72000
    ],
-   "sha256": "f6831313f5294444"
+   "sha256": "0dc01f705d660411"
   },
   {
    "file": "census2/shard-072.json",
@@ -588,7 +588,7 @@
     72001,
     73000
    ],
-   "sha256": "e03ce5caa256a198"
+   "sha256": "335e2617236ace8a"
   },
   {
    "file": "census2/shard-073.json",
@@ -596,7 +596,7 @@
     73001,
     74000
    ],
-   "sha256": "26be92fce89f6544"
+   "sha256": "c896f4982ddf2981"
   },
   {
    "file": "census2/shard-074.json",
@@ -604,7 +604,7 @@
     74001,
     75000
    ],
-   "sha256": "3390fa8604f48c6d"
+   "sha256": "31199586a5da2578"
   },
   {
    "file": "census2/shard-075.json",
@@ -612,7 +612,7 @@
     75001,
     76000
    ],
-   "sha256": "4b70f4b35ef50bbf"
+   "sha256": "1254d8581f48ed73"
   },
   {
    "file": "census2/shard-076.json",
@@ -620,7 +620,7 @@
     76001,
     77000
    ],
-   "sha256": "795c917d21d8fa1e"
+   "sha256": "d0fec8eef68db63d"
   },
   {
    "file": "census2/shard-077.json",
@@ -628,7 +628,7 @@
     77001,
     78000
    ],
-   "sha256": "1a98f47d4b859d5a"
+   "sha256": "e1dfe23163620d2e"
   },
   {
    "file": "census2/shard-078.json",
@@ -636,7 +636,7 @@
     78001,
     79000
    ],
-   "sha256": "1c4f5599dceae8da"
+   "sha256": "2b769e40e74f893c"
   },
   {
    "file": "census2/shard-079.json",
@@ -644,7 +644,7 @@
     79001,
     80000
    ],
-   "sha256": "c0e0cb8207ec60ea"
+   "sha256": "c9af8984de891a1a"
   },
   {
    "file": "census2/shard-080.json",
@@ -652,7 +652,7 @@
     80001,
     81000
    ],
-   "sha256": "ef8bf35c6e007f30"
+   "sha256": "065a1e556697b7c1"
   },
   {
    "file": "census2/shard-081.json",
@@ -660,7 +660,7 @@
     81001,
     82000
    ],
-   "sha256": "24aacd8b4908ff42"
+   "sha256": "006b59b6d4144bba"
   },
   {
    "file": "census2/shard-082.json",
@@ -668,7 +668,7 @@
     82001,
     83000
    ],
-   "sha256": "6dc94ae8fa532e84"
+   "sha256": "d4b2918a3fac9644"
   },
   {
    "file": "census2/shard-083.json",
@@ -676,7 +676,7 @@
     83001,
     84000
    ],
-   "sha256": "7aa265b8bf05f2ae"
+   "sha256": "8d14d217c924101d"
   },
   {
    "file": "census2/shard-084.json",
@@ -684,7 +684,7 @@
     84001,
     85000
    ],
-   "sha256": "521b205d8a0e2975"
+   "sha256": "d31cd3ad6a17335d"
   },
   {
    "file": "census2/shard-085.json",
@@ -692,7 +692,7 @@
     85001,
     86000
    ],
-   "sha256": "7589c9dd3e889c17"
+   "sha256": "a0671e9b8c6b9f76"
   },
   {
    "file": "census2/shard-086.json",
@@ -700,7 +700,7 @@
     86001,
     87000
    ],
-   "sha256": "c23509dc9ecdaa15"
+   "sha256": "1baead660c1d7244"
   },
   {
    "file": "census2/shard-087.json",
@@ -708,7 +708,7 @@
     87001,
     88000
    ],
-   "sha256": "cc39bf6974ec82c8"
+   "sha256": "b6727f8b672b2e13"
   },
   {
    "file": "census2/shard-088.json",
@@ -716,7 +716,7 @@
     88001,
     89000
    ],
-   "sha256": "777db795c27c5130"
+   "sha256": "7fb6ba3e903ada8a"
   },
   {
    "file": "census2/shard-089.json",
@@ -724,7 +724,7 @@
     89001,
     90000
    ],
-   "sha256": "1b64d6a006d46b73"
+   "sha256": "1bfbcfe8b60f3836"
   },
   {
    "file": "census2/shard-090.json",
@@ -732,7 +732,7 @@
     90001,
     91000
    ],
-   "sha256": "7e23c1ab6d023ab2"
+   "sha256": "16c49864ac95c6ad"
   },
   {
    "file": "census2/shard-091.json",
@@ -740,7 +740,7 @@
     91001,
     92000
    ],
-   "sha256": "a4c0ea35d951ef0e"
+   "sha256": "ef0bc35580af7fe8"
   },
   {
    "file": "census2/shard-092.json",
@@ -748,7 +748,7 @@
     92001,
     93000
    ],
-   "sha256": "3eada429e25b48af"
+   "sha256": "97ccd1ed6a9a28ce"
   },
   {
    "file": "census2/shard-093.json",
@@ -756,7 +756,7 @@
     93001,
     94000
    ],
-   "sha256": "ebb0db1c55600908"
+   "sha256": "d8304f708c82c485"
   },
   {
    "file": "census2/shard-094.json",
@@ -764,7 +764,7 @@
     94001,
     95000
    ],
-   "sha256": "e394145602926e17"
+   "sha256": "de09322794444d14"
   },
   {
    "file": "census2/shard-095.json",
@@ -772,7 +772,7 @@
     95001,
     96000
    ],
-   "sha256": "42620c7c8e843749"
+   "sha256": "2348c40a23950a78"
   },
   {
    "file": "census2/shard-096.json",
@@ -780,7 +780,7 @@
     96001,
     97000
    ],
-   "sha256": "0eae0bbc2d7f4b84"
+   "sha256": "10c6f81f0e870ca6"
   },
   {
    "file": "census2/shard-097.json",
@@ -788,7 +788,7 @@
     97001,
     98000
    ],
-   "sha256": "be8ec115e41dc744"
+   "sha256": "18616b5eef165a28"
   },
   {
    "file": "census2/shard-098.json",
@@ -796,7 +796,7 @@
     98001,
     99000
    ],
-   "sha256": "c83f20fc04d4dcda"
+   "sha256": "e6e5ee853120e3ce"
   },
   {
    "file": "census2/shard-099.json",
@@ -804,8 +804,7 @@
     99001,
     100000
    ],
-   "sha256": "7c7fab0d23570678"
+   "sha256": "0b1f7d77992e04a3"
   }
- ],
- "rev": "9a23ec71bf3116ac"
+ ]
 }
