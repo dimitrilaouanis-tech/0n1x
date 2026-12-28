@@ -1,7 +1,7 @@
 {
  "version": 2,
  "epoch": "2026-12-28T16:02:54Z",
- "count": 100000,
+ "count": 100000000,
  "merkle_root": "f2aef74db7295b140dea99956175edaeba55eaabc459d505948ba1c67f4eb2d5",
  "note": "balances = genesis + signed ledger flow; recompute the root from the shards to verify",
  "circulating": 67488741,
@@ -806,5 +806,6 @@
    ],
    "sha256": "dc65d0bd05c94898"
   }
- ]
+ ],
+ "rev": "c4cd22c3ed884fec"
 }
